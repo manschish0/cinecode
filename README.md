@@ -212,6 +212,8 @@ Araç çalıştırabilen ve skill okuyabilen başka bir ajan kullanıyorsan ona 
 
 Ajan kendi klasörünü bilir. Kitin araçları ve kontrolleri orada da çalışır; bekçi kancaları yalnızca Claude Code'da çalışır. Bu ajanları kullanıcılar çalıştırdı; önerilen ortam Claude Code.
 
+**Codex:** `~/.agents/skills/cinecode` altındaki genel kurulum otomatik bulunur; `$cinecode` ile seçilebilir. Soru ve medya araçları, `STATE.md` ile sohbete devam etme, kullanım bilgileri ve yardımcı modeller için [Codex uyumluluk rehberini](references/codex.md) oku. Claude bekçi kancaları etkin değildir; taşınabilir render ve kalite kontrolleri kullanılabilir.
+
 ## Hızlı başlangıç
 
 1. Ajanında boş bir klasör aç (bkz. Kurulum).

@@ -41,6 +41,10 @@ This file is the core. Open a reference only when a step names it, and only its 
 
 Reply in the user's language; project files stay in English unless the user prefers otherwise. Messages are short: what was made, where, one or two questions, a recommendation.
 
+## Codex compatibility
+
+When running in Codex, read [references/codex.md](references/codex.md) before starting or resuming work. Its host mappings apply to Claude-specific instructions throughout this kit, including references, generated briefs and copied project files; the film workflow and approval gates still apply. Use Codex's available question and media tools, resume through `STATE.md`, and use its supported models and delegation rules. The Claude hooks and `usage.py` do not provide guard enforcement or usage accounting in Codex; keep the portable `make.py` and `qc.py` checks.
+
 ## Asking the user
 
 Use the question tool when there is one (Claude Code `AskUserQuestion`: 1–4 questions a call, 2–4 options, a header of at most 12 characters; Cursor `AskQuestion`); otherwise one numbered message.

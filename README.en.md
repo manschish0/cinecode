@@ -212,6 +212,8 @@ If you use another agent that can run tools and read skills, tell it:
 
 The agent knows its own folder. The kit's tools and checks run there too; the guard hooks run only in Claude Code. Users have run it in these agents; Claude Code is the recommended setup.
 
+**Codex:** a global installation in `~/.agents/skills/cinecode` is discovered automatically and can be selected with `$cinecode`. Read [the Codex compatibility guide](references/codex.md) for question and media tools, `STATE.md` handoffs, usage reporting and helper models. The Claude guard hooks stay inactive; the portable render and quality checks remain available.
+
 ## Quick start
 
 1. Open an empty folder in your agent (see Install).
